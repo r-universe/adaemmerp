@@ -1,7 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/adaemmerp/adaemmerp.r-universe.dev
 	branch = HEAD
 [submodule "lpirfs"]
 	path = lpirfs
-	url = https://github.com/adaemmerp/lpirfs
+	url = https://github.com/AdaemmerP/lpirfs
